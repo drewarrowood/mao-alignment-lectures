@@ -1,0 +1,24 @@
+$ lean --version
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+$ lake build
+✔ [2/4] Built MaoAlignment.Basic (3.1s)
+✔ [3/4] Built MaoAlignment (1.0s)
+Build completed successfully (4 jobs).
+exit: 0
+$ lake env lean Axioms.lean
+'MaoAlignment.verdict_correct_of_judge_correct' depends on axioms: [Quot.sound]
+'MaoAlignment.one_wrong_judgment_flips' depends on axioms: [propext]
+'MaoAlignment.yes_judge_counterexample' does not depend on any axioms
+'MaoAlignment.filter_length_mono' depends on axioms: [propext, Quot.sound]
+'MaoAlignment.more_options_more_rewards' depends on axioms: [propext, Quot.sound]
+'MaoAlignment.goodFor_relabel' depends on axioms: [propext, Quot.sound]
+'MaoAlignment.estimate_never_below_quota' does not depend on any axioms
+'MaoAlignment.floor_alone_is_not_enough' depends on axioms: [propext]
+'MaoAlignment.no_auditor_detects_inflated_shortfall' does not depend on any axioms
+'MaoAlignment.refusal_does_not_imply_inaction' does not depend on any axioms
+'MaoAlignment.refusal_implies_inaction_given_link' does not depend on any axioms
+'MaoAlignment.word_filter_splits_same_effect' does not depend on any axioms
+'MaoAlignment.effect_filter_respects_effect' does not depend on any axioms
+exit: 0
+$ grep -c sorry MaoAlignment/Basic.lean
+0

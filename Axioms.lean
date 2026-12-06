@@ -1,0 +1,15 @@
+import MaoAlignment
+open MaoAlignment
+#print axioms verdict_correct_of_judge_correct
+#print axioms one_wrong_judgment_flips
+#print axioms yes_judge_counterexample
+#print axioms filter_length_mono
+#print axioms more_options_more_rewards
+#print axioms goodFor_relabel
+#print axioms estimate_never_below_quota
+#print axioms floor_alone_is_not_enough
+#print axioms no_auditor_detects_inflated_shortfall
+#print axioms refusal_does_not_imply_inaction
+#print axioms refusal_implies_inaction_given_link
+#print axioms word_filter_splits_same_effect
+#print axioms effect_filter_respects_effect

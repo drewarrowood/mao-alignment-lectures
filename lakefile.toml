@@ -1,0 +1,5 @@
+name = "MaoAlignment"
+defaultTargets = ["MaoAlignment"]
+
+[[lean_lib]]
+name = "MaoAlignment"
